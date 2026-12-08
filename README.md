@@ -1,8 +1,9 @@
 # Cyber Security
 
 ## Information
-- Engchita Boonard 
-- 6702041610223
-- Sports
-- Music
-- I Want Grade A++
+- **Name:** Engchita B. (Eng)
+- **Student ID:** 6702041610***
+- **Hobbies:** Sports
+- **Interests:** Music
+- **Expectation:** I Want Grade A++.
+
